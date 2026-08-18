@@ -1,21 +1,36 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f7fb;
-  --foreground: #1e2433;
-  --surface: #f0f2f8;
+  --background: #f6f1ff;
+  --foreground: #1e1833;
+  --surface: #f3edff;
   --surface-elevated: #ffffff;
-  --muted: #6b728c;
-  --border: #e4e7f0;
-  --primary: #7367f0;
+  --muted: #6b5f8a;
+  --border: #e8ddff;
+  --primary: #7c3aed;
   --primary-foreground: #ffffff;
   --success: #28c76f;
   --warning: #ff9f43;
   --error: #ea5455;
   --info: #00cfe8;
   --sidebar: #ffffff;
-  --sidebar-foreground: #1e2433;
+  --sidebar-foreground: #1e1833;
   --navbar: #ffffff;
+  --heading-from: #7c3aed;
+  --heading-via: #db2777;
+  --heading-to: #0891b2;
+  --timer-block-glow: rgb(124 58 237 / 0.12);
+  --timer-block-sheen: rgb(255 255 255 / 0.35);
+  --timer-block-fill: linear-gradient(
+    160deg,
+    rgb(255 255 255 / 0.82) 0%,
+    rgb(246 241 255 / 0.9) 100%
+  );
+  --page-gradient: radial-gradient(
+    ellipse 70% 50% at 50% 40%,
+    rgb(167 139 250 / 0.18),
+    transparent 70%
+  );
 }
 
 @theme inline {
@@ -40,40 +55,70 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #161d31;
-    --foreground: #d0d2d6;
-    --surface: #1e2640;
-    --surface-elevated: #283046;
-    --muted: #b4b7bd;
-    --border: #3b4253;
-    --primary: #7367f0;
-    --primary-foreground: #ffffff;
+    --background: #0b0618;
+    --foreground: #f3e8ff;
+    --surface: #160e2b;
+    --surface-elevated: #1d1436;
+    --muted: #c4b5e0;
+    --border: #3b2a63;
+    --primary: #c4b5fd;
+    --primary-foreground: #1e1833;
     --success: #28c76f;
     --warning: #ff9f43;
     --error: #ea5455;
     --info: #00cfe8;
-    --sidebar: #283046;
-    --sidebar-foreground: #d0d2d6;
-    --navbar: #283046;
+    --sidebar: #1d1436;
+    --sidebar-foreground: #f3e8ff;
+    --navbar: #1d1436;
+    --heading-from: #c4b5fd;
+    --heading-via: #f9a8d4;
+    --heading-to: #67e8f9;
+    --timer-block-glow: rgb(88 28 135 / 0.22);
+    --timer-block-sheen: rgb(196 181 253 / 0.08);
+    --timer-block-fill: linear-gradient(
+      160deg,
+      rgb(22 14 43 / 0.92) 0%,
+      rgb(11 6 24 / 0.88) 100%
+    );
+    --page-gradient: radial-gradient(
+      ellipse 70% 50% at 50% 40%,
+      rgb(88 28 135 / 0.28),
+      transparent 72%
+    );
   }
 }
 
 .dark {
-  --background: #161d31;
-  --foreground: #d0d2d6;
-  --surface: #1e2640;
-  --surface-elevated: #283046;
-  --muted: #b4b7bd;
-  --border: #3b4253;
-  --primary: #7367f0;
-  --primary-foreground: #ffffff;
+  --background: #0b0618;
+  --foreground: #f3e8ff;
+  --surface: #160e2b;
+  --surface-elevated: #1d1436;
+  --muted: #c4b5e0;
+  --border: #3b2a63;
+  --primary: #c4b5fd;
+  --primary-foreground: #1e1833;
   --success: #28c76f;
   --warning: #ff9f43;
   --error: #ea5455;
   --info: #00cfe8;
-  --sidebar: #283046;
-  --sidebar-foreground: #d0d2d6;
-  --navbar: #283046;
+  --sidebar: #1d1436;
+  --sidebar-foreground: #f3e8ff;
+  --navbar: #1d1436;
+  --heading-from: #c4b5fd;
+  --heading-via: #f9a8d4;
+  --heading-to: #67e8f9;
+  --timer-block-glow: rgb(88 28 135 / 0.22);
+  --timer-block-sheen: rgb(196 181 253 / 0.08);
+  --timer-block-fill: linear-gradient(
+    160deg,
+    rgb(22 14 43 / 0.92) 0%,
+    rgb(11 6 24 / 0.88) 100%
+  );
+  --page-gradient: radial-gradient(
+    ellipse 70% 50% at 50% 40%,
+    rgb(88 28 135 / 0.28),
+    transparent 72%
+  );
 }
 
 body {

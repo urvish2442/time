@@ -13,24 +13,25 @@ export const CountdownTimer = ({ initialDiff }) => {
 
   return (
     <section
-      className="flex w-full max-w-5xl flex-col items-center gap-8 text-center sm:gap-10"
+      className="relative z-10 flex w-full max-w-5xl flex-col items-center gap-10 text-center sm:gap-12"
       aria-labelledby="timer-heading"
     >
-      <div className="flex flex-col items-center gap-3">
+      <div className="flex flex-col items-center gap-4">
         <h1
           id="timer-heading"
-          className="text-4xl font-semibold tracking-tight text-[var(--foreground)] sm:text-5xl lg:text-6xl"
+          className="bg-gradient-to-r from-[var(--heading-from)] via-[var(--heading-via)] to-[var(--heading-to)] bg-clip-text text-5xl font-bold tracking-tight text-transparent sm:text-6xl lg:text-7xl"
         >
           {diff ? heading : "Coming soon.."}
         </h1>
-        <p className="max-w-md text-sm text-[var(--muted)] sm:text-base">
-          {`${statusLabel} ${TARGET_DATE_LABEL}`}
-        </p>
+        <span
+          className="h-1 w-24 rounded-full bg-gradient-to-r from-[var(--heading-from)] via-[var(--heading-via)] to-[var(--heading-to)]"
+          aria-hidden="true"
+        />
       </div>
 
       {diff ? (
         <div
-          className="grid w-full max-w-4xl grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4"
+          className="grid w-full max-w-5xl grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-5"
           role="timer"
           aria-label={`${heading}. ${statusLabel} ${TARGET_DATE_LABEL}: ${diff.days} days, ${diff.hours} hours, ${diff.minutes} minutes, ${diff.seconds} seconds`}
         >

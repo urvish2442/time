@@ -1,5 +1,6 @@
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/constants/site";
 import { CountdownTimer } from "@/features/timer/components/CountdownTimer";
+import { TimerBackdrop } from "@/features/timer/components/TimerBackdrop";
 import {
   TARGET_DATE_ISO,
   TARGET_DATE_LABEL,
@@ -50,11 +51,12 @@ export default function Home() {
   const initialDiff = getTimeDiff(TARGET_TIMESTAMP);
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-[var(--background)] px-4 py-10 sm:px-8">
+    <main className="relative isolate flex min-h-screen items-center justify-center overflow-hidden px-4 py-12 sm:px-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(eventJsonLd) }}
       />
+      <TimerBackdrop />
       <CountdownTimer initialDiff={initialDiff} />
     </main>
   );
