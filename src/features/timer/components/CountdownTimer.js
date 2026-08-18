@@ -31,7 +31,7 @@ export const CountdownTimer = ({ initialDiff }) => {
 
       {diff ? (
         <div
-          className="grid w-full max-w-5xl grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-5"
+          className="grid w-full max-w-5xl grid-cols-4 gap-2 sm:gap-4 md:gap-5"
           role="timer"
           aria-label={`${heading}. ${statusLabel} ${TARGET_DATE_LABEL}: ${diff.days} days, ${diff.hours} hours, ${diff.minutes} minutes, ${diff.seconds} seconds`}
         >
