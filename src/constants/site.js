@@ -4,4 +4,4 @@ export const SITE_URL =
 export const SITE_NAME = "Time";
 
 export const SITE_DESCRIPTION =
-  "Live countdown showing time remaining or elapsed since 19 August 2019 at 9:00 AM.";
+  "Live countdown showing time remaining or elapsed since 19 August 2026 at 9:00 AM.";
